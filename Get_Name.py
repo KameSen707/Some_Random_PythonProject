@@ -1,5 +1,5 @@
 """
-Return Def Multiple Times And If Arg Didn't Happen It Returns Text "It Detects Fake Snakes 2 :D"
+Return Def Multiple Times And If Arg Didn't Happen It Returns Text "it doesn't accept refusals"
 """
 count = 0
 def Get_name():
@@ -7,14 +7,14 @@ def Get_name():
 
     count += 1
     if count >= 5:
-        print("BRO JUST ENTER UR NAME !")
-    name = input('Enter ur name:')
+        print("JUST ENTER YOUR NAME !")
+    name = input('Enter your name:')
     return name if name else Get_name() 
 
 myname = Get_name()
 
-if myname == ('Solid Snake'):
+if myname == ('no'):
    while True:
-    print("NO, THAT IS NOT SOLID SNAKE !")
+    print("AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA")
 else:
  print(f'Hello, {myname}!')
